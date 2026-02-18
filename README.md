@@ -36,8 +36,9 @@ python -m venv venv
 venv\Scripts\activate
 
 # Install dependencies
-pip install -r requirements.txt
+1. pip install -r requirements.txt
 2. Run the tests
+
 From the project root:
 
 pytest -v
