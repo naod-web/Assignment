@@ -30,8 +30,8 @@ pytest-cov==5.0.0
 pytest-mock==3.14.0
 
 How to Run Tests Locally
-1. Install dependencies (recommended: use a virtual environment)
-# Create and activate virtual environment (Windows)
+1. Install dependencies (recommended: I use a virtual environment)
+# I Create and activate virtual environment (Windows)
 python -m venv venv
 venv\Scripts\activate
 
